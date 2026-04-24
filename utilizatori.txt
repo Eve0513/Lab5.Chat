@@ -1,0 +1,30 @@
+~~ SiStEm ChAt - DaTe SaLvAtE ~~
+Nr total utilizatori: 2
+
+~~ UTILIZATOR ~~
+ID: 13
+Nume: eva
+Numar conversatii: 1
+
+  Conversatie 1 - cu utilizatorul ID 1
+  Numar mesaje: 1
+    Mesaj 1:
+      Expeditor: eva
+      Continut: lol
+      Data si ora: 24-04-2026 12:54:07
+
+
+~~ UTILIZATOR ~~
+ID: 1
+Nume: MELA
+Numar conversatii: 1
+
+  Conversatie 1 - cu utilizatorul ID 13
+  Numar mesaje: 1
+    Mesaj 1:
+      Expeditor: eva
+      Continut: lol
+      Data si ora: 24-04-2026 12:54:07
+
+
+!! SfArSiT FiSiEr !!
